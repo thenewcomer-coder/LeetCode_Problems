@@ -10,7 +10,7 @@ import lombok.RequiredArgsConstructor;
 
 @RestController
 @RequiredArgsConstructor
-public class PalindromeController {
+public class TestController {
     private final IsAnagram isAnagram;
     private final TopKElements topKElements;
 
