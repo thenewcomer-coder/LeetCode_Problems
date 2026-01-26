@@ -11,12 +11,12 @@ import jakarta.annotation.PostConstruct;
 @Service
 public class EncoderDecoder {
 
-    @PostConstruct
-    public void runOnStartup() {
-        System.out.println("Running EncoderDecoder test on startup...");
-        List<String> result = decode("10!@#$%^&*()#");
-        System.out.println("Decoded: " + result);
-    }
+    // @PostConstruct
+    // public void runOnStartup() {
+    //     System.out.println("Running EncoderDecoder test on startup...");
+    //     List<String> result = decode("10!@#$%^&*()#");
+    //     System.out.println("Decoded: " + result);
+    // }
 
     public List<String> decode(String str) {
         List<String> decodedList = new ArrayList<>();
